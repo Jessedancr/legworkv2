@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Watch Codegen",
+      "type": "shell",
+      "command": "./scripts/watch_codegen.sh",
+      "isBackground": true,
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "silent",
+        "panel": "dedicated",
+        "showReuseMessage": false,
+        "clear": true
+      },
+      "problemMatcher": {
+        "owner": "build_runner",
+        "pattern": {
+          "regexp": "^\\[SEVERE\\]\\s+(.*)$",
+          "message": 1
+        },
+        "background": {
+          //   "activeBegins": true,
+          "beginsPattern": "Starting Build|Watching",
+          "endsPattern": "Succeeded after|Failed after"
+        }
+      }
+    }
+  ]
+}
