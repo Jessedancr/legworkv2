@@ -1,0 +1,11 @@
+targets:
+  $default:
+    sources:
+      - $package$
+      - lib/**
+      - test/**
+      - web/**
+      - benchmark/**
+      - bin/**
+      - pubspec.*
+      - env/**
